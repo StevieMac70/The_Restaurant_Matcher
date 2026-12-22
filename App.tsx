@@ -813,7 +813,7 @@ export default function App() {
                     style={styles.googleButton}
                   >
                     <Text style={styles.googleButtonText}>G</Text>
-                    <Text style={styles.googleButtonLabel}>Continue with Google</Text>
+                    <Text style={styles.googleButtonLabel}>Sign in with Google</Text>
                   </TouchableOpacity>
                   <Text style={styles.orLabel}>OR USE EMAIL</Text>
                   <TextInput
