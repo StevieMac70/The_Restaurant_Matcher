@@ -4,14 +4,22 @@ Restaurant Matcher helps a group choose where to eat. Browse restaurants near yo
 
 ## Run the app
 
-Requirements: Node.js and Expo Go for a device preview.
+Requirements: Node.js.
 
 ```sh
 npm install
-npm start
+npm run web
 ```
 
-Scan the QR code with Expo Go on iPhone or Android. `npm run typecheck` checks TypeScript.
+This opens the website in your browser. To run the native app, use `npm start` and scan the QR code with Expo Go. `npm run typecheck` checks TypeScript.
+
+## Build and publish the website
+
+```sh
+npm run build:web
+```
+
+Expo exports the production website to `dist/`. Deploy that folder to a static web host such as Netlify, Vercel, or GitHub Pages. Configure your production domain in Supabase **Authentication → URL Configuration** before enabling Google sign-in on the deployed site.
 
 Without Supabase credentials, Discover shows sample restaurants and account/group flows remain unavailable. Copy `.env.example` to `.env` and configure:
 
@@ -43,4 +51,4 @@ Location is requested only when searching; it is not stored by this app. Restaur
 
 Restrict the Google key to Places API (New) and configure usage quotas/billing in Google Cloud. The edge function avoids shipping that key in the app.
 
-This is an initial mobile MVP. Group voting is persisted and shared through Supabase; live vote updates and a final consensus flow are not included yet.
+This is an initial cross-platform MVP. Group voting is persisted and shared through Supabase; live vote updates and a final consensus flow are not included yet.
