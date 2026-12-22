@@ -1,0 +1,2 @@
+# Restaurant_Matcher
+Tired of asking, "Where do you want to eat?" and never getting an answer?  Restaurant Matcher takes the frustration out of deciding where to eat! Gather 2 to 7 friends, family members, or coworkers and discover nearby restaurants together.  Simply swipe left for YES or right for NO on restaurants near your location. Everyone gets a vote, and Restaurant Matcher helps your group find a place everyone can agree on.  Less debating. More eating!
